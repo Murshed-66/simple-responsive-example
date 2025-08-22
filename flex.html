@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>responsive Flex</title>
+
+    <style>
+        .container{
+            display: flex;
+            gap: 20px;
+        }
+        .Box{
+            background-color: darkcyan;
+            padding: 20px;
+            border-radius: 20px;
+        }
+        @media screen and (max-width:576px){
+            .container{
+                flex-direction: column;
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <h2>Flexible Flex </h2>
+    <div class="container">
+        <div class="Box">
+            <h3>First Box</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Numquam, nesciunt incidunt ab provident qui natus velit molestiae libero? Error alias optio sit natus ex voluptas, maiores odio maxime unde dolor.</p>
+        </div>
+        <div class="Box">
+             <h3>Second Box</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Numquam, nesciunt incidunt ab provident qui natus velit molestiae libero? Error alias optio sit natus ex voluptas, maiores odio maxime unde dolor.</p></div>
+    </div>
+</body>
+</html>
